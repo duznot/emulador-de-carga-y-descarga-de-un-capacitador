@@ -14,6 +14,11 @@ import { ChartsPanel } from './components/chartsPanel.js';
 import { DataTablesPanel } from './components/dataTables.js';
 import { TheoryPanel } from './components/theoryPanel.js';
 
+console.info('[RC] Módulo principal cargado', {
+  url: import.meta.url,
+  base: import.meta.env.BASE_URL,
+});
+
 const SPEEDS = [1, 5, 10, 20, 50];
 const assetUrl = (name) => `${import.meta.env.BASE_URL}${name}`;
 
