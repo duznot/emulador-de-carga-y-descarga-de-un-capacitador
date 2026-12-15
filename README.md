@@ -149,7 +149,7 @@ Renderiza con **KaTeX** todas las ecuaciones del circuito RC junto a indicadores
 
 ## Publicación en GitHub Pages
 
-El workflow `.github/workflows/deploy-pages.yml` compila la aplicación y publica `dist/` en GitHub Pages cada vez que se actualiza `main`.
+El workflow `.github/workflows/deploy-pages.yml` compila la aplicación y publica `dist/` en GitHub Pages cada vez que se actualiza `main`. Para desplegar en Vercel, importa el repositorio y usa `npm run build` como comando de compilación y `dist` como directorio de salida; `vercel.json` ya contiene esa configuración.
 
 En **Settings → Pages → Build and deployment**, selecciona **GitHub Actions** como fuente. Después de integrar los cambios en `main`, revisa la ejecución de **Deploy to GitHub Pages** en la pestaña **Actions**. La aplicación queda disponible en `https://duznot.github.io/emulador-de-carga-y-descarga-de-un-capacitador/`.
 
