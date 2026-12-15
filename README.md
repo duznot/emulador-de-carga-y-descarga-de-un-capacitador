@@ -8,6 +8,20 @@ Aplicación web interactiva de laboratorio virtual y osciloscopio digital para e
 
 Este emulador reproduce fielmente la práctica de laboratorio de electromagnetismo sobre circuitos **Resistencia–Condensador (RC)** en corriente continua. Permite manipular en tiempo real los parámetros del circuito, conmutar entre carga, circuito abierto y descarga en cualquier instante intermedio sin errores de cálculo, visualizar las curvas características en un osciloscopio de tres canales, registrar automáticamente los datos experimentales cada `20 s` y exportar los resultados directamente a **Microsoft Excel (`.xlsx`)** o **CSV (`;`)**.
 
+### Demo en línea
+
+La aplicación está desplegada y disponible en: **[Emulador de carga y descarga de un condensador](https://emulador-de-carga-y-descarga-de-un.vercel.app/)**.
+
+### Capturas de la aplicación
+
+Vista del circuito interactivo y sus controles durante una simulación:
+
+![Circuito RC interactivo y panel de control](public/Captura%20grafica.png)
+
+Vista del osciloscopio, las tablas de datos experimentales y el análisis teórico:
+
+![Gráficas, registro experimental y análisis teórico](public/tablas%20y%20datos.png)
+
 ---
 
 ## ¿Cómo funciona y para qué sirve cada módulo?
@@ -122,8 +136,8 @@ emulador-rc/
 
 1. **Clonar el repositorio** (o descargar la carpeta del proyecto):
    ```bash
-   git clone <URL_DEL_REPOSITORIO>
-   cd emulador-rc
+   git clone https://github.com/duznot/emulador-de-carga-y-descarga-de-un-capacitador.git
+   cd emulador-de-carga-y-descarga-de-un-capacitador
    ```
 
 2. **Instalar las dependencias**:
