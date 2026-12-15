@@ -2,12 +2,49 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/escudounipamplona.png" />
+    <link rel="icon" type="image/png" href="%BASE_URL%escudounipamplona.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Emulador RC — Universidad de Pamplona (Norte de Santander)</title>
   </head>
   <body>
     <div id="app"></div>
+    <script>
+      console.info('[RC] HTML cargado', {
+        url: window.location.href,
+        base: document.baseURI,
+      });
+
+      window.addEventListener('error', (event) => {
+        if (event.target instanceof HTMLScriptElement) {
+          const scriptUrl = event.target.src;
+          console.error('[RC] No se pudo cargar el módulo JavaScript', scriptUrl);
+          fetch(scriptUrl, { cache: 'no-store' })
+            .then((response) => {
+              console.error('[RC] Respuesta del módulo', {
+                url: response.url,
+                status: response.status,
+                contentType: response.headers.get('content-type'),
+              });
+              return response.text();
+            })
+            .then((body) => console.error('[RC] Inicio de la respuesta recibida', body.slice(0, 200)))
+            .catch((error) => console.error('[RC] No se pudo inspeccionar el módulo', error));
+          return;
+        }
+
+        console.error('[RC] Error de JavaScript', {
+          message: event.message,
+          file: event.filename,
+          line: event.lineno,
+          column: event.colno,
+          error: event.error,
+        });
+      }, true);
+
+      window.addEventListener('unhandledrejection', (event) => {
+        console.error('[RC] Promesa rechazada sin manejar', event.reason);
+      });
+    </script>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

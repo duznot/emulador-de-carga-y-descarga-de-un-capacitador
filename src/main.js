@@ -14,7 +14,13 @@ import { ChartsPanel } from './components/chartsPanel.js';
 import { DataTablesPanel } from './components/dataTables.js';
 import { TheoryPanel } from './components/theoryPanel.js';
 
+console.info('[RC] Módulo principal cargado', {
+  url: import.meta.url,
+  base: import.meta.env.BASE_URL,
+});
+
 const SPEEDS = [1, 5, 10, 20, 50];
+const assetUrl = (name) => `${import.meta.env.BASE_URL}${name}`;
 
 function renderAppShell() {
   const app = document.querySelector('#app');
@@ -25,7 +31,7 @@ function renderAppShell() {
         <div class="uni-top-row">
           <div class="uni-identity">
             <div class="uni-crest-wrap" title="Universidad de Pamplona — 66 Años">
-              <img class="uni-crest-img" src="/logo_66_up.png" alt="Escudo Universidad de Pamplona 66 Años" />
+              <img class="uni-crest-img" src="${assetUrl('logo_66_up.png')}" alt="Escudo Universidad de Pamplona 66 Años" />
             </div>
             <div class="brand-block">
               <span class="brand-eyebrow">Universidad de Pamplona · Norte de Santander · Colombia</span>
@@ -36,13 +42,13 @@ function renderAppShell() {
 
           <div class="uni-seals" aria-label="Sellos de acreditación y aniversario Universidad de Pamplona">
             <div class="seal-pill dark-seal" title="66 Años Universidad de Pamplona">
-              <img class="seal-img" src="/66_png.png" alt="66 Años Universidad de Pamplona" />
+              <img class="seal-img" src="${assetUrl('66_png.png')}" alt="66 Años Universidad de Pamplona" />
             </div>
             <div class="seal-pill" title="Acreditación Institucional en Alta Calidad Multicampus">
-              <img class="seal-img" src="/logo_acreditacion_png.png" alt="Acreditación Alta Calidad Multicampus" />
+              <img class="seal-img" src="${assetUrl('logo_acreditacion_png.png')}" alt="Acreditación Alta Calidad Multicampus" />
             </div>
             <div class="seal-pill" title="Acreditación Internacional EQUAA">
-              <img class="seal-img" src="/logo-equaa.png" alt="Acreditación Internacional EQUAA" />
+              <img class="seal-img" src="${assetUrl('logo-equaa.png')}" alt="Acreditación Internacional EQUAA" />
             </div>
           </div>
         </div>
@@ -328,7 +334,7 @@ function renderAppShell() {
       <footer class="uni-footer">
         <div class="uni-footer-left">
           <div class="uni-footer-crest">
-            <img src="/escudounipamplona.png" alt="Escudo Oficial Universidad de Pamplona" />
+            <img src="${assetUrl('escudounipamplona.png')}" alt="Escudo Oficial Universidad de Pamplona" />
           </div>
           <div class="uni-footer-text">
             <strong>Universidad de Pamplona · Norte de Santander, Colombia</strong>
@@ -337,13 +343,13 @@ function renderAppShell() {
         </div>
         <div class="uni-footer-logos">
           <div class="footer-logo-badge dark">
-            <img src="/66_png.png" alt="66 Años Universidad de Pamplona" />
+            <img src="${assetUrl('66_png.png')}" alt="66 Años Universidad de Pamplona" />
           </div>
           <div class="footer-logo-badge">
-            <img src="/logo_acreditacion_png.png" alt="Acreditación Alta Calidad Multicampus" />
+            <img src="${assetUrl('logo_acreditacion_png.png')}" alt="Acreditación Alta Calidad Multicampus" />
           </div>
           <div class="footer-logo-badge">
-            <img src="/logo-equaa.png" alt="Acreditación Internacional EQUAA" />
+            <img src="${assetUrl('logo-equaa.png')}" alt="Acreditación Internacional EQUAA" />
           </div>
         </div>
       </footer>
