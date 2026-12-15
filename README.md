@@ -129,18 +129,14 @@ Renderiza con **KaTeX** todas las ecuaciones del circuito RC junto a indicadores
 ## Instalación y Ejecución Local
 
 ### Requisitos previos
-- [Node.js](https://nodejs.org/) **v18 o superior** (incluye `npm`).
+- [Node.js](https://nodejs.org/) **v20.19 o superior** (o **v22.12 o superior**) y `npm`.
 - [Git](https://git-scm.com/) (si deseas clonar el repositorio).
 
 ### Pasos de instalación
 
 1. **Clonar el repositorio** (o descargar la carpeta del proyecto):
    ```bash
-<<<<<<< HEAD
    git clone https://github.com/duznot/emulador-de-carga-y-descarga-de-un-capacitador.git
-=======
-   git clone <URL_DEL_REPOSITORIO>
->>>>>>> 14d236ba524e88724a8bceb5745d82da7e5238f0
    cd emulador-de-carga-y-descarga-de-un-capacitador
    ```
 
@@ -165,11 +161,17 @@ Renderiza con **KaTeX** todas las ecuaciones del circuito RC junto a indicadores
   npm run preview
   ```
 
-## Publicación en GitHub Pages
+## Despliegue
 
-El workflow `.github/workflows/deploy-pages.yml` compila la aplicación y publica `dist/` en GitHub Pages cada vez que se actualiza `main`. Para desplegar en Vercel, importa el repositorio y usa `npm run build` como comando de compilación y `dist` como directorio de salida; `vercel.json` ya contiene esa configuración.
+### Vercel
 
-En **Settings → Pages → Build and deployment**, selecciona **GitHub Actions** como fuente. Después de integrar los cambios en `main`, revisa la ejecución de **Deploy to GitHub Pages** en la pestaña **Actions**. La aplicación queda disponible en `https://duznot.github.io/emulador-de-carga-y-descarga-de-un-capacitador/`.
+Importa este repositorio en Vercel y deja la configuración de compilación en sus valores predeterminados para Vite. El archivo `vercel.json` establece el comando `npm run build` y el directorio de salida `dist/`. La base de rutas para Vercel es `/`, por lo que la aplicación y sus recursos se sirven desde el dominio asignado al proyecto.
+
+### GitHub Pages
+
+El workflow `.github/workflows/deploy-pages.yml` compila la aplicación y publica `dist/` cada vez que se actualiza la rama `main`. En **Settings → Pages → Build and deployment**, selecciona **GitHub Actions** como fuente. La configuración de Vite usa la ruta base `/emulador-de-carga-y-descarga-de-un-capacitador/` para este despliegue.
+
+URL de GitHub Pages: [https://duznot.github.io/emulador-de-carga-y-descarga-de-un-capacitador/](https://duznot.github.io/emulador-de-carga-y-descarga-de-un-capacitador/).
 
 ---
 
