@@ -86,7 +86,7 @@ Renderiza con **KaTeX** todas las ecuaciones del circuito RC junto a indicadores
 ## Estructura del Proyecto
 
 ```text
-emulador-rc/
+./
 ├── index.html                      # Documento HTML principal e ícono institucional
 ├── package.json                    # Dependencias y scripts de Vite
 ├── vite.config.js                  # Configuración de Vite (con DevTools deshabilitado)
@@ -123,7 +123,7 @@ emulador-rc/
 1. **Clonar el repositorio** (o descargar la carpeta del proyecto):
    ```bash
    git clone <URL_DEL_REPOSITORIO>
-   cd emulador-rc
+   cd emulador-de-carga-y-descarga-de-un-capacitador
    ```
 
 2. **Instalar las dependencias**:
@@ -146,6 +146,12 @@ emulador-rc/
   ```bash
   npm run preview
   ```
+
+## Publicación en GitHub Pages
+
+El workflow `.github/workflows/deploy-pages.yml` compila la aplicación y publica `dist/` en GitHub Pages cada vez que se actualiza `main`.
+
+En **Settings → Pages → Build and deployment**, selecciona **GitHub Actions** como fuente. Después de integrar los cambios en `main`, revisa la ejecución de **Deploy to GitHub Pages** en la pestaña **Actions**. La aplicación queda disponible en `https://duznot.github.io/emulador-de-carga-y-descarga-de-un-capacitador/`.
 
 ---
 
