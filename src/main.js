@@ -42,13 +42,13 @@ function renderAppShell() {
 
           <div class="uni-seals" aria-label="Sellos de acreditación y aniversario Universidad de Pamplona">
             <div class="seal-pill dark-seal" title="66 Años Universidad de Pamplona">
-              <img class="seal-img" src="${assetUrl('66_png.png')}" alt="66 Años Universidad de Pamplona" />
+              <img class="seal-img" src="${assetUrl('')}" alt="66 Años Universidad de Pamplona" />
             </div>
             <div class="seal-pill" title="Acreditación Institucional en Alta Calidad Multicampus">
-              <img class="seal-img" src="${assetUrl('logo_acreditacion_png.png')}" alt="Acreditación Alta Calidad Multicampus" />
+              <img class="seal-img" src="${assetUrl('')}" alt="Acreditación Alta Calidad Multicampus" />
             </div>
             <div class="seal-pill" title="Acreditación Internacional EQUAA">
-              <img class="seal-img" src="${assetUrl('logo-equaa.png')}" alt="Acreditación Internacional EQUAA" />
+              <img class="seal-img" src="${assetUrl('')}" alt="Acreditación Internacional EQUAA" />
             </div>
           </div>
         </div>
@@ -343,13 +343,13 @@ function renderAppShell() {
         </div>
         <div class="uni-footer-logos">
           <div class="footer-logo-badge dark">
-            <img src="${assetUrl('66_png.png')}" alt="66 Años Universidad de Pamplona" />
+            <img src="${assetUrl('')}" alt="66 Años Universidad de Pamplona" />
           </div>
           <div class="footer-logo-badge">
-            <img src="${assetUrl('logo_acreditacion_png.png')}" alt="Acreditación Alta Calidad Multicampus" />
+            <img src="${assetUrl('')}" alt="Acreditación Alta Calidad Multicampus" />
           </div>
           <div class="footer-logo-badge">
-            <img src="${assetUrl('logo-equaa.png')}" alt="Acreditación Internacional EQUAA" />
+            <img src="${assetUrl('')}" alt="Acreditación Internacional EQUAA" />
           </div>
         </div>
       </footer>
