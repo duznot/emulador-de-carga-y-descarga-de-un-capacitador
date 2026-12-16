@@ -30,9 +30,7 @@ function renderAppShell() {
       <header class="uni-banner">
         <div class="uni-top-row">
           <div class="uni-identity">
-            <div class="uni-crest-wrap" title="Universidad de Pamplona — 66 Años">
-              <img class="uni-crest-img" src="${assetUrl('logo_66_up.png')}" alt="Escudo Universidad de Pamplona 66 Años" />
-            </div>
+        
             <div class="brand-block">
               <span class="brand-eyebrow">Universidad de Pamplona · Norte de Santander · Colombia</span>
               <h1 class="brand-title">Emulador de Laboratorio RC — Carga y Descarga de un Condensador</h1>
@@ -40,16 +38,7 @@ function renderAppShell() {
             </div>
           </div>
 
-          <div class="uni-seals" aria-label="Sellos de acreditación y aniversario Universidad de Pamplona">
-            <div class="seal-pill dark-seal" title="66 Años Universidad de Pamplona">
-              <img class="seal-img" src="${assetUrl('')}" alt="66 Años Universidad de Pamplona" />
-            </div>
-            <div class="seal-pill" title="Acreditación Institucional en Alta Calidad Multicampus">
-              <img class="seal-img" src="${assetUrl('')}" alt="Acreditación Alta Calidad Multicampus" />
-            </div>
-            <div class="seal-pill" title="Acreditación Internacional EQUAA">
-              <img class="seal-img" src="${assetUrl('')}" alt="Acreditación Internacional EQUAA" />
-            </div>
+     
           </div>
         </div>
 
@@ -333,25 +322,13 @@ function renderAppShell() {
       <!-- Pie de página institucional Universidad de Pamplona -->
       <footer class="uni-footer">
         <div class="uni-footer-left">
-          <div class="uni-footer-crest">
-            <img src="${assetUrl('escudounipamplona.png')}" alt="Escudo Oficial Universidad de Pamplona" />
-          </div>
+        
           <div class="uni-footer-text">
             <strong>Universidad de Pamplona · Norte de Santander, Colombia</strong>
             <span>Emulador de Laboratorio de Electromagnetismo · Circuito RC · "Formando líderes para la construcción de un nuevo país en paz"</span>
           </div>
         </div>
-        <div class="uni-footer-logos">
-          <div class="footer-logo-badge dark">
-            <img src="${assetUrl('')}" alt="66 Años Universidad de Pamplona" />
-          </div>
-          <div class="footer-logo-badge">
-            <img src="${assetUrl('')}" alt="Acreditación Alta Calidad Multicampus" />
-          </div>
-          <div class="footer-logo-badge">
-            <img src="${assetUrl('')}" alt="Acreditación Internacional EQUAA" />
-          </div>
-        </div>
+      
       </footer>
     </div>
   `;
